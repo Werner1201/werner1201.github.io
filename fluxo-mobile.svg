@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 520" font-family="Arial,sans-serif" fill="#edf2f8">
+<title>Fluxo de trabalho com o Hybrid Harness</title>
+<defs><pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#29323d"/></pattern></defs>
+<rect width="390" height="520" fill="#0d1117"/><rect width="390" height="520" fill="url(#grid)"/>
+<g stroke-width="2" fill="none"><path d="M80 149v18q0 12 20 12h75q20 0 20 20" stroke="#ffb454"/><path d="M195 149v50" stroke="#5fd0a0"/><path d="M310 149v18q0 12-20 12h-75q-20 0-20 20" stroke="#7aa2ff"/><path d="M195 412v29" stroke="#5fd0a0"/></g>
+<g fill="#141b24" stroke="#3b495a"><rect x="18" y="25" width="354" height="124" rx="10"/><rect x="18" y="199" width="354" height="213" rx="10"/><path d="M18 241h354"/></g>
+<circle cx="39" cy="54" r="4" fill="#ffb454"/><circle cx="39" cy="87" r="4" fill="#5fd0a0"/><circle cx="39" cy="120" r="4" fill="#7aa2ff"/>
+<g font-size="17" font-weight="bold"><text x="54" y="60">Modelo local</text><text x="54" y="93">Servidor MCP</text><text x="54" y="126">GPU AMD</text></g>
+<g fill="#c1cdd9" font-size="16" text-anchor="end"><text x="350" y="60">Qwen3.8</text><text x="350" y="93">Hybrid Harness</text><text x="350" y="126">llama.cpp · ROCm</text><text x="350" y="226">terminal</text></g>
+<g fill="#637286"><circle cx="40" cy="220" r="4"/><circle cx="55" cy="220" r="4"/><circle cx="70" cy="220" r="4"/></g>
+<text x="39" y="274" font-size="20" font-weight="bold">Hybrid Harness</text>
+<g font-size="17" font-family="monospace"><text x="39" y="306">01  Definir a tarefa</text><text x="39" y="333">02  Gerar código</text><text x="39" y="360">03  Validar arquivos</text><text x="39" y="387">04  Revisar resultado</text></g>
+<rect x="90" y="441" width="210" height="54" rx="8" fill="#141b24" stroke="#3b495a"/>
+<g fill="none" stroke="#5fd0a0" stroke-width="2"><circle cx="140" cy="468" r="10"/><path d="m135 468 4 4 7-8"/></g>
+<text x="161" y="475" font-size="19">Revisão</text></svg>

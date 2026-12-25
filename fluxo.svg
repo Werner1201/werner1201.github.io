@@ -1,0 +1,78 @@
+<svg viewBox="0 0 1000 430" xmlns="http://www.w3.org/2000/svg" role="img" focusable="false">
+  <title>Fluxo de trabalho do Hybrid Harness</title><defs>
+    <pattern id="dotgrid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#242b35"/>
+    </pattern>
+    <linearGradient id="screenGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#151c25"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1000" height="430" fill="#0d1117"/>
+  <rect x="0" y="0" width="1000" height="430" fill="url(#dotgrid)"/>
+  <circle cx="500" cy="215" r="190" fill="none" stroke="#1a212b" stroke-width="1"/>
+  <circle cx="500" cy="215" r="130" fill="none" stroke="#1a212b" stroke-width="1" stroke-dasharray="3 7"/>
+
+  <g fill="none" stroke-width="2.5" stroke-linecap="round">
+    <path d="M260 100 C 315 100, 340 140, 370 140" stroke="#ffb454"/>
+    <path d="M260 215 C 315 215, 340 215, 370 215" stroke="#5fd0a0"/>
+    <path d="M260 330 C 315 330, 340 290, 370 290" stroke="#7aa2ff"/>
+    <path d="M770 215 C 810 215, 830 215, 850 215" stroke="#5fd0a0"/>
+  </g>
+  <g fill="#0d1117" stroke="#39424e" stroke-width="1.5">
+    <circle cx="260" cy="100" r="5"/>
+    <circle cx="260" cy="215" r="5"/>
+    <circle cx="260" cy="330" r="5"/>
+    <circle cx="770" cy="215" r="5"/>
+    <circle cx="850" cy="215" r="5"/>
+  </g>
+
+  <g>
+    <rect x="30" y="60" width="230" height="80" rx="10" fill="#11161d" stroke="#2a3340"/>
+    <circle cx="52" cy="82" r="4" fill="#5fd0a0"/>
+    <text x="68" y="88" font-family="Arial" font-weight="bold" font-size="23" fill="#e6edf3">Modelo local</text>
+    <text x="52" y="120" font-family="Arial" font-size="19" fill="#b9c3ce">Qwen3.8</text>
+  </g>
+
+  <g>
+    <rect x="30" y="175" width="230" height="80" rx="10" fill="#11161d" stroke="#2a3340"/>
+    <circle cx="52" cy="197" r="4" fill="#ffb454"/>
+    <text x="68" y="203" font-family="Arial" font-weight="bold" font-size="23" fill="#e6edf3">Servidor MCP</text>
+    <text x="52" y="235" font-family="Arial" font-size="19" fill="#b9c3ce">Hybrid Harness</text>
+  </g>
+
+  <g>
+    <rect x="30" y="290" width="230" height="80" rx="10" fill="#11161d" stroke="#2a3340"/>
+    <circle cx="52" cy="312" r="4" fill="#7aa2ff"/>
+    <text x="68" y="318" font-family="Arial" font-weight="bold" font-size="23" fill="#e6edf3">GPU AMD</text>
+    <text x="52" y="350" font-family="Arial" font-size="19" fill="#b9c3ce">llama.cpp · ROCm</text>
+  </g>
+
+  <g>
+    <rect x="370" y="45" width="400" height="340" rx="12" fill="url(#screenGrad)" stroke="#39424e" stroke-width="1.5"/>
+    <line x1="370" y1="85" x2="770" y2="85" stroke="#2a3340"/>
+    <circle cx="392" cy="65" r="4" fill="#39424e"/>
+    <circle cx="408" cy="65" r="4" fill="#39424e"/>
+    <circle cx="424" cy="65" r="4" fill="#39424e"/>
+    <text x="750" y="71" font-family="Arial" font-size="19" fill="#b9c3ce" text-anchor="end">terminal</text>
+
+    <text x="392" y="125" font-family="Arial" font-weight="bold" font-size="23" fill="#e6edf3">Hybrid Harness</text>
+    <text x="392" y="170" font-family="monospace" font-size="21" fill="#c9d1d9">01  Definir a tarefa</text>
+    <text x="392" y="205" font-family="monospace" font-size="21" fill="#c9d1d9">02  Gerar código</text>
+    <text x="392" y="240" font-family="monospace" font-size="21" fill="#c9d1d9">03  Validar arquivos</text>
+    <text x="392" y="275" font-family="monospace" font-size="21" fill="#c9d1d9">04  Revisar resultado</text>
+    <rect x="392" y="295" width="10" height="15" fill="#ffb454"/>
+  </g>
+
+  <g>
+    <rect x="850" y="135" width="120" height="160" rx="8" fill="#11161d" stroke="#2a3340"/>
+    <rect x="866" y="155" width="70" height="7" rx="3" fill="#39424e"/>
+    <rect x="866" y="175" width="88" height="7" rx="3" fill="#2a3340"/>
+    <rect x="866" y="195" width="60" height="7" rx="3" fill="#2a3340"/>
+    <rect x="866" y="215" width="78" height="7" rx="3" fill="#2a3340"/>
+    <circle cx="910" cy="250" r="9" fill="none" stroke="#5fd0a0" stroke-width="2"/>
+    <path d="M905 250 l4 4 l8 -8" fill="none" stroke="#5fd0a0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="910" y="285" font-family="Arial" font-size="19" fill="#b9c3ce" text-anchor="middle">Revisão</text>
+  </g>
+</svg>

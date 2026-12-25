@@ -1,0 +1,112 @@
+*{box-sizing:border-box}
+:root{--ink:#20211d;--paper:#f6f5ee;--red:#ed4822;--rule:#bebeb5;--mono:'Cascadia Mono',Consolas,monospace}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0 auto;padding:0 5.5%;max-width:1550px;color:var(--ink);background:var(--paper);font:17px/1.52 Arial,Helvetica,sans-serif}
+h1,h2,h3,p,figure{margin:0}
+a{color:inherit;text-decoration:none}
+a:hover,summary:hover .name{color:#b83110}
+:focus-visible{outline:3px solid #2253b9;outline-offset:6px}
+.symbols,.skip:not(:focus){width:1px;height:1px;position:absolute;overflow:hidden;clip-path:inset(50%)}
+.skip:focus{position:absolute;top:10px;background:var(--paper);padding:10px;z-index:2}
+svg{display:block;width:21px;height:21px}
+header,nav,.github,.cta,.section-title,footer,footer a,.label,.name,figcaption{display:flex;align-items:center}
+header,footer,.section-title,.name,figcaption{justify-content:space-between}
+header{padding:24px 0;border-bottom:1px solid var(--ink);font-size:15px;font-weight:600}
+.logo svg{width:56px;height:32px}
+nav{gap:clamp(20px,3.2vw,58px);margin-left:auto;margin-right:4vw}
+nav a{padding:7px 0}
+.github{gap:8px;border:1px solid;border-radius:40px;padding:8px 17px}
+.up{transform:rotate(-45deg)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:3%;align-items:center;padding:clamp(52px,5.2vw,86px) 0 clamp(54px,6vw,100px)}
+.label,.tech,.section-title>span,article>span,figcaption{font:500 13px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.055em}
+.label{gap:11px}
+.label span{width:10px;height:10px;background:var(--red)}
+h1{font-size:clamp(82px,9.9vw,154px);letter-spacing:-.083em;line-height:.88;margin:26px 0 28px -.05em}
+h1 span{color:var(--red)}
+.lead{max-width:44ch;font-size:clamp(17px,1.36vw,21px);letter-spacing:-.016em;color:#43443e}
+.cta{width:max-content;margin-top:30px;gap:25px;border-radius:60px;background:var(--ink);color:var(--paper);padding:14px 23px;font-size:16px;font-weight:bold}
+.cta svg{transform:rotate(90deg);transition:translate .2s}
+.cta:hover{color:var(--paper);background:#a92e10}
+.cta:hover svg{translate:0 3px}
+figure{min-width:0;position:relative}
+.drawing{width:100%;height:auto;overflow:visible}
+figcaption{font-size:11px;letter-spacing:.04em;margin:15px 3.6% 0;color:#54544e}
+figcaption span{display:none}
+figcaption:before{content:"FIG. 01"}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  .drawing :is(.cap,.middle,.base){transition:transform .6s cubic-bezier(.22,.8,.3,1)}
+  .drawing .cap{transform:translateY(92px)}
+  .drawing .middle{transform:translateY(-6px)}
+  .drawing .base{transform:translateY(-84px)}
+  .drawing .guides{opacity:0;transition:opacity .18s}
+  figure:hover .drawing :is(.cap,.middle,.base){transform:none}
+  figure:hover .drawing .guides{opacity:1;transition-delay:.14s}
+}
+.block,footer{border-top:1.5px solid var(--ink);padding:44px 0 80px}
+h2{font-size:clamp(40px,4.8vw,74px);line-height:1.06;letter-spacing:-.066em}
+.section-title{margin-bottom:36px;align-items:baseline}
+.work{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.3%;align-items:start}
+summary{display:block;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+.poster{display:block;overflow:hidden}
+.poster svg{width:100%;height:auto;transition:transform .35s}
+summary:hover svg{transform:scale(1.045)}
+.notes{background:#bcb9ee}.harness{background:#f9a684}.lab{background:#ccd992}
+.tech{display:block;margin:19px 0 8px;font-size:12px}
+.name{font-size:clamp(23px,2.3vw,36px);letter-spacing:-.05em;font-weight:bold;line-height:1.25;gap:8px}
+.name:after{content:"+";display:grid;place-items:center;border:1px solid;border-radius:50%;width:30px;height:30px;flex-shrink:0;font:22px/1 Arial}
+[open] .name:after{content:"−"}
+details p,article p{margin-top:15px;color:#43443e;max-width:55ch}
+#trajetoria{display:grid;grid-template-columns:36% 1fr;align-items:baseline}
+article{grid-column:2;display:grid;grid-template-columns:25% 1fr;align-items:baseline}
+article+article{border-top:1px solid var(--rule);padding-top:32px;margin-top:32px}
+h3{font-size:clamp(24px,2.2vw,34px);letter-spacing:-.05em;line-height:1.2}
+strong{display:block;font-size:15px;margin-top:6px}
+footer{padding-top:52px;align-items:end}
+footer h2{margin:18px 0 24px}
+footer a{gap:12px;width:max-content;border-bottom:1px solid}
+.contact-links{display:flex;flex-wrap:wrap;gap:16px 32px}
+.contact-links a{padding:8px 0;font-weight:bold}
+.back{font-size:14px}
+@media(max-width:950px){
+#trajetoria{display:block}article{margin-top:32px}
+.hero{grid-template-columns:1fr 1fr}h1{font-size:10vw}
+.work{gap:18px}.tech{font-size:11px}
+}
+@media(max-width:740px){
+body{padding:0 5%}
+header{padding:16px 0;font-size:14px;flex-wrap:wrap;row-gap:14px}
+.logo svg{width:46px;height:26px}
+nav{order:3;flex-basis:100%;justify-content:space-between;margin:0}
+.github{padding:6px 13px}
+.hero{display:flex;flex-direction:column;align-items:stretch;padding:44px 0 38px;gap:40px}
+h1{font-size:min(20vw,112px);margin:23px 0 25px -.05em}
+figure{width:100%;max-width:460px;margin:auto}
+.block,footer{padding:32px 0 48px}
+.work{grid-template-columns:1fr;gap:36px}
+.section-title{margin-bottom:26px}.section-title>span{display:none}
+.tech{font-size:12px}.name{font-size:30px}
+article{grid-template-columns:1fr;gap:12px}
+footer{align-items:start;flex-direction:column;gap:40px}
+}
+.blurb{display:block;margin-top:12px;color:#43443e;font-size:17px;line-height:1.48;max-width:38ch}
+details[open] summary{padding-bottom:20px;border-bottom:1px solid var(--rule)}
+details h3{font-size:20px;margin-top:24px;letter-spacing:-.035em}
+details p{margin-top:7px;font-size:16px}
+#processo h2{margin:20px 0 28px}
+.process-intro{display:grid;grid-template-columns:1fr 1fr;gap:5%;font-size:clamp(17px,1.35vw,21px);color:#43443e}
+.flow{margin:38px auto 0;max-width:none}
+.flow img{display:block;width:100%;height:auto;background:#0d1117}
+.flow figcaption{margin:14px 0 0}
+.flow figcaption span{display:inline}
+.flow figcaption:before{display:none}
+footer h2{max-width:17ch}
+.back{flex-shrink:0}
+@media(max-width:760px){
+  .process-intro{grid-template-columns:1fr;gap:16px}
+  .flow{margin-top:24px}
+  nav{font-size:clamp(12px,3.45vw,15px);gap:6px}
+  .flow figcaption{font-size:10px}
+}
+@media(max-width:355px){nav{flex-wrap:wrap;gap:6px 14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}summary:hover svg{transform:none}}
